@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李克用的个人博客</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="navbar-inner">
+        <a href="index.html" class="nav-logo">李克用</a>
+        <button class="nav-toggle" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">首页</a></li>
+            <li><a href="about.html">关于我</a></li>
+            <li><a href="projects.html">作品展示</a></li>
+            <li><a href="blog.html">博客</a></li>
+            <li><a href="contact.html">联系方式</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="hero-avatar">李</div>
+    <h1>你好，我是李克用</h1>
+    <p>热爱技术与创作，这里记录了我的思考、作品和成长过程。</p>
+    <div class="hero-links">
+        <a href="about.html" class="btn btn-primary">了解更多</a>
+        <a href="projects.html" class="btn btn-outline">查看作品</a>
+    </div>
+</header>
+
+<main class="content">
+    <section style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 60px;">
+        <div style="border: 1px solid var(--gray-200); border-radius: 8px; padding: 28px;">
+            <h3 style="margin-bottom: 8px;">最新文章</h3>
+            <p style="color: var(--gray-500); font-size: 0.9rem; margin-bottom: 16px;">建站心得与技术分享</p>
+            <a href="blog.html" class="btn btn-outline" style="font-size: 0.85rem; padding: 6px 16px;">查看全部</a>
+        </div>
+        <div style="border: 1px solid var(--gray-200); border-radius: 8px; padding: 28px;">
+            <h3 style="margin-bottom: 8px;">项目作品</h3>
+            <p style="color: var(--gray-500); font-size: 0.9rem; margin-bottom: 16px;">个人项目与实践成果</p>
+            <a href="projects.html" class="btn btn-outline" style="font-size: 0.85rem; padding: 6px 16px;">查看全部</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 李克用</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
